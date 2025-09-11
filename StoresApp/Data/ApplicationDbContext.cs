@@ -3,9 +3,9 @@ using StoresApp.Models;
 
 namespace StoresApp.Data;
 
-public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> context) : DbContext(context)
+public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> option) : DbContext(option)
 {
-     public DbSet<ProductModel> Products { get; set; }
+     public virtual DbSet<ProductModel> Products { get; set; }
 
      protected override void OnModelCreating(ModelBuilder modelBuilder)
      {
