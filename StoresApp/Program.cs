@@ -1,5 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using StoresApp.Data;
+using StoresApp.Repostitory;
+using StoresApp.Services;
 
 namespace StoresApp;
 
@@ -16,6 +18,9 @@ public class Program
         {
             option.UseSqlServer(builder.Configuration.GetConnectionString("AppStoreDb"));
         });
+
+        builder.Services.AddScoped<IStoreRepository, StoreRepository>();
+        builder.Services.AddScoped<IStoreServices, StoreService>();
         
         var app = builder.Build();
 
