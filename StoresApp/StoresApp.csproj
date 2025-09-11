@@ -4,11 +4,15 @@
         <TargetFramework>net8.0</TargetFramework>
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
+        <UserSecretsId>7ffecd13-ee09-45fb-9456-c6584a1e12a7</UserSecretsId>
     </PropertyGroup>
 
     <ItemGroup>
-      <Folder Include="Models\" />
       <Folder Include="Service\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.19" />
     </ItemGroup>
 
 </Project>
