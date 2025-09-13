@@ -14,7 +14,7 @@ public record CreateDto
     public decimal Price { get; init; }
     
     [StringLength(2048, ErrorMessage = "Image Url Cannot be longer than 2048 characters")]
-    public string ImagePath { get; init; } = string.Empty;
+    public string ImagePath { get; set; } = string.Empty;
     
     public IFormFile?  ImageFile { get; init; }
 }
