@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using StoresApp.Data;
 using StoresApp.Models;
+using StoresApp.Models.Dto;
 
 namespace StoresApp.Repostitory;
 
