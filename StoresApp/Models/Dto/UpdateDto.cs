@@ -20,5 +20,5 @@ public record UpdateDto
     // Store image file name (not full path!)
     public string ImagePath { get; init; } = string.Empty;
     
-    public FormFile?  ImageFile { get; init; }
+    public IFormFile?  ImageFile { get; init; }
 }
