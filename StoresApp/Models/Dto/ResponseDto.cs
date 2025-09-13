@@ -8,7 +8,7 @@ public record ResponseDto(
     string ImagePath
     )
 {
-    public ResponseDto(ProductModel model) : this (
+    public ResponseDto(Models.ProductModel model) : this (
         model.Id,
         model.Name,
         model.Description,
@@ -16,7 +16,5 @@ public record ResponseDto(
         model.ImagePath
         )
     {
-       
-        
     }
 }
